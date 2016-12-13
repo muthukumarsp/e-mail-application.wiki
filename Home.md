@@ -26,21 +26,21 @@
 
 ## Not in the scope
 
-1) No html support
-2) No attachement support
+1 No html support
+2 No attachement support
 
 
 # Technology Stack 
 
 ## Front End 
-  1) Angular 2
-  2) Bootstrap/SASS
+  1.    Angular 2
+  2.    Bootstrap/SASS
   
 
 ## Backend 
-   1) NodeJS, ExpressJS
-   2) SendGrid - https://sendgrid.com/
-   3) MailGun - http://www.mailgun.com/
+   1.    NodeJS, ExpressJS
+   2.    SendGrid - https://sendgrid.com/
+   3.    MailGun - http://www.mailgun.com/
 
 
 
