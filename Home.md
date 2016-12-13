@@ -4,30 +4,20 @@
 
 * [Introduction](https://d3js.org/#introduction)
 * [API Reference](/d3/d3/blob/master/API.md)
-* [Release Notes](/d3/d3/blob/master/CHANGES.md)
-* [Gallery](/d3/d3/wiki/Gallery)
-* [Examples](http://bl.ocks.org/mbostock)
-* [Tutorials](/d3/d3/wiki/Tutorials)
-* [Plugins](/d3/d3/wiki/Plugins)
-* [d3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
-* [d3-js Google Group](http://groups.google.com/group/d3-js)
-* [d3-js Slack Channel](https://d3js.slack.com) ([Invite](https://d3-slackin.herokuapp.com/))
-* [d3-js Gitter Channel](https://gitter.im/d3/d3)
-* d3-js IRC Channel => #d3.js on irc.freenode.net
+
 
 
 ## Application Requirements
 
-1) User should be able to enter valid e-mail ids in 'To', 'Cc', 'Bcc' fields.
-2) User should be able to enter text-content.
-3) User should be able to send the e-mail to the receipients.
-4) User should be able to get message delivery/error feedback from the application.
-5) 
+1.    User should be able to enter valid e-mail ids in 'To', 'Cc', 'Bcc' fields.
+2.    User should be able to enter text-content.
+3.    User should be able to send the e-mail to the receipients.
+4.    User should be able to get message delivery/error feedback from the application.
 
 ## Not in the scope
 
-1 No html support
-2 No attachement support
+1.    No html support
+2.    No attachement support
 
 
 # Technology Stack 
